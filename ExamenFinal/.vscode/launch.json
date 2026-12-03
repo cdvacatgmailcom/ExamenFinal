@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Buscaminas (gráfico)",
+      "request": "launch",
+      "mainClass": "ec.ups.buscaminas.Main",
+      "console": "integratedTerminal"
+    },
+    {
+      "type": "java",
+      "name": "Buscaminas (consola)",
+      "request": "launch",
+      "mainClass": "ec.ups.buscaminas.Main",
+      "args": "--consola",
+      "console": "integratedTerminal"
+    }
+  ]
+}

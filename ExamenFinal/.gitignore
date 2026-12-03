@@ -1,0 +1,7 @@
+target/
+*.class
+partida.dat
+.idea/
+*.iml
+
+bin/
