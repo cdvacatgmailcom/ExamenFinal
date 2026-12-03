@@ -68,7 +68,7 @@ Diagrama de clases UML: [docs/diagrama-clases.md](docs/diagrama-clases.md).
 ## Equipo
 | Integrante | Responsabilidad |
 |---|---|
-| (nombre 1) | Modelo: `Casilla`, subclases, `Tablero` |
-| (nombre 2) | Reglas: `Juego`, `Jugador`, `EstadoJuego` + pruebas |
-| (nombre 3) | Vista y controlador, `Coordenada` |
-| (nombre 4) | Persistencia, excepciones, documentación e informe |
+| Mateo Alexander Molina Cevallos | Modelo: `Casilla`, subclases, `Tablero` |
+| Washington Felipe Sislema Quinaluisa | Reglas: `Juego`, `Jugador`, `EstadoJuego` + pruebas |
+| Deriam Albán | Vista y controlador, `Coordenada` |
+| Carlos Daniel Vaca Tulcán | Persistencia, excepciones, documentación e informe |
